@@ -1,7 +1,7 @@
 {
  "surum": 1,
- "guncellendi": "2026-11-01T08:57:02.055Z",
- "adet": 64,
+ "guncellendi": "2026-12-01T10:28:33.081Z",
+ "adet": 65,
  "kaynaklar": [
   {
    "id": "LIB-001",
@@ -1547,6 +1547,30 @@
    ],
    "platform": "Her ikisi",
    "kurumsal": false
+  },
+  {
+   "id": "LIB-068",
+   "baslik": "Üretken Yapay Zekaya Hazır Olmak: Yetenek, Liderlik ve Kültürel Dönüşüme Dair Perspektifler",
+   "kaynak": "TÜSİAD (Bain & Company ile; A. Guastella, E. Seçkin)",
+   "yil": "2025",
+   "tur": "Rapor / Araştırma",
+   "kategori": "AI ve Geleceğin Çalışma Biçimleri",
+   "kategori2": "İşbirliği, Organizasyon ve Değişim",
+   "dil": "TR",
+   "dilNotu": "Türkçe; özgün metin İngilizce, Türkçe metin resmî çeviri değil.",
+   "sure": "Uzun rapor",
+   "erisim": "Ücretsiz",
+   "url": "https://www.tusiad.org/tr/yayinlar/raporlar/item/download/10497_9e05cb5da657affa60f7ec3f7981a888",
+   "not": "Bu rapor Türkiye'deki üst yöneticilerin üretken yapay zekâya bakışını kendi verisiyle ortaya koyuyor. Heyecanın yüksek olduğunu, ancak net bir yol haritası olan şirketlerin hâlâ azınlıkta kaldığını gösteriyor.",
+   "soru": "",
+   "gbmc": "",
+   "hedef": [
+    "Program / Portföy / PMO Liderleri",
+    "Sponsorlar ve Fonksiyon Yöneticileri",
+    "Üst Yöneticiler"
+   ],
+   "platform": "Her ikisi",
+   "kurumsal": true
   }
  ]
 }
