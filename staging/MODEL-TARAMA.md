@@ -6,6 +6,9 @@ Bu dosya, Yapay Zekâ Okuryazarlığı eğitimindeki **Güncel Modeller** bölü
 
 Beş araç, bu sırayla: ChatGPT (OpenAI), Claude (Anthropic), Gemini (Google), Microsoft Copilot (Microsoft), DeepSeek (DeepSeek). Yeni bir araç eklenmez; önemli bir araç ortaya çıktıysa yalnızca özet e-postasında önerilir.
 
+**İzleme listesi** (tabloya eklenmez; yalnızca özet e-postasında ayrı bir "İzleme" başlığı altında değerlendirilir):
+- Amazon Ergo (Amazon, 01.12.2026'da tanıtılan açık ağırlıklı model): Herkese açık bir sohbet uygulaması çıktı mı, lisans ve fiyat açıklandı mı, Bedrock dışında nerede sunuluyor? Tüketici sohbet uygulaması çıkarsa listeye eklenmesini e-postada öner; karar Murat'ındır.
+
 ## 2. Kaynaklar
 
 Öncelik sırası: şirketin kendi duyuru, yardım ve fiyat sayfaları → şirketin geliştirici belgeleri ve değişiklik günlüğü → saygın teknoloji haberleri. Forum ve blog yazıları tek başına kaynak olmaz. Her öneride en az bir `https://` kaynak bulunur; kaynakta yazmayan bilgi eklenmez.
