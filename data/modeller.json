@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncellendi": "2026-12-02T11:51:44.839Z",
+ "guncellendi": "2026-12-02T11:57:11.878Z",
  "adet": 5,
  "modeller": [
   {
@@ -9,14 +9,14 @@
    "sirket": "OpenAI",
    "ulke": "ABD",
    "hizli": "GPT-6 Luna (Free ve Go planlarında varsayılan)",
-   "guclu": "GPT-6 Sol (Plus ve üstü planlarda varsayılan)",
+   "guclu": "GPT-6.2 Sol (Plus, Pro, Business ve Enterprise’ta sohbet sekmesinde; 23.11.2026’dan itibaren)",
    "enGuclu": "GPT-6.2 Astra (ChatGPT Work ve Codex’te; normal sohbette yok)",
    "dusunme": "Sohbette düşünme seviyeleri; Free planda “Think” düğmesi",
    "ucretsiz": "GPT-6 Luna ile sınırsız günlük sohbet; dosya, görsel, ses ve veri analizi araçlarında ayrı limitler",
    "kurumsal": "ChatGPT Business / ChatGPT Enterprise",
    "veri": "Bireysel hesaplarda sohbetlerin model geliştirmede kullanılması ayara bağlı. Business ve Enterprise’da iş verileri varsayılan olarak eğitimde kullanılmaz.",
-   "kaynak": "https://intuitionlabs.ai/articles/chatgpt-plans-comparison",
-   "kontrol": "2026-11-23"
+   "kaynak": "https://www.notebookcheck.net/GPT-6-2-comes-to-ChatGPT-s-Chat-tab-but-only-for-paid-plans.1458765.0.html",
+   "kontrol": "2026-12-01"
   },
   {
    "sira": 2,
@@ -54,14 +54,14 @@
    "sirket": "Microsoft",
    "ulke": "ABD",
    "hizli": "“Auto” (Microsoft uygun modeli seçer)",
-   "guclu": "OpenAI GPT-6 Sol · Anthropic Claude Sonnet 5.5 ve Opus 5.5",
-   "enGuclu": "OpenAI GPT-6 Astra (Cowork ve Copilot Studio’da)",
+   "guclu": "OpenAI GPT-6.2 Sol · Anthropic Claude Sonnet 5.5 ve Opus 5.5",
+   "enGuclu": "OpenAI GPT-6.2 Astra (Cowork’ta; Copilot Studio’da GPT-6 Astra)",
    "dusunme": "Researcher ajanı; model seçiminde OpenAI ve Claude seçenekleri",
    "ucretsiz": "Tüketici Copilot uygulaması; modeli Microsoft seçer",
    "kurumsal": "Microsoft 365 Copilot",
    "veri": "Kurumsal sürüm şirket belgelerine kullanıcının yetkisiyle erişir ve Microsoft 365 güvenlik kurallarıyla çalışır. Claude modellerinin açık olup olmadığını şirketin BT yöneticisi belirler.",
-   "kaynak": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/more-models-one-copilot/4559035",
-   "kontrol": "2026-11-23"
+   "kaynak": "https://learn.microsoft.com/en-us/copilot/cowork/whats-new",
+   "kontrol": "2026-12-01"
   },
   {
    "sira": 5,
